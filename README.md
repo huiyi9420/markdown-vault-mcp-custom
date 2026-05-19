@@ -9,6 +9,8 @@ A generic markdown collection [MCP](https://modelcontextprotocol.io/) server wit
 **[Documentation](https://pvliesdonk.github.io/markdown-vault-mcp/)** | **[PyPI](https://pypi.org/project/markdown-vault-mcp/)** | **[Docker](https://github.com/pvliesdonk/markdown-vault-mcp/pkgs/container/markdown-vault-mcp)**
 
 Point it at a directory of Markdown files (an Obsidian vault, a docs folder, a Zettelkasten, a PARA vault) and it exposes search, read, write, and edit tools over the Model Context Protocol.
+
+中文使用说明：本 fork 支持 OpenAI-compatible 向量接口。Claude Code、OpenCode、Codex、Cursor、Trae 的详细安装和配置方式见 [中文配置指南](docs/guides/ai-client-setup-zh.md)。
 <!-- DOMAIN-END -->
 
 ## Features
