@@ -33,7 +33,7 @@ classifiers = [
 dependencies = [
     "fastmcp-pvl-core>=2.1.0,<3",
     # PROJECT-DEPS-START — add domain dependencies below; kept across copier update
-    "python-frontmatter>=1.0",
+    "python-frontmatter>=1.3.0",
     "requests>=2.33.0",
     # PROJECT-DEPS-END
 ]
